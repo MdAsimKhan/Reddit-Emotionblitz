@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="full-screen" content="yes" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  </head>
+  <body>
+    <div class="game-container">
+      <!-- Game Header -->
+      <div class="game-header">
+        <div class="score-display">
+          <span class="score-label">Score:</span>
+          <span class="score-value" id="score">0</span>
+        </div>
+        <div class="timer-display">
+          <span class="timer-value" id="timer">5</span>
+        </div>
+        <div class="stats-display">
+          <span class="accuracy" id="accuracy">0%</span>
+        </div>
+        <div class="round-display">
+          <span class="round-label">Round:</span>
+          <span class="round-value" id="round">1/10</span>
+        </div>
+      </div>
+
+      <!-- Game Content Area -->
+      <div class="content-area" id="content-area">
+        <div class="welcome-screen" id="welcome-screen">
+          <h1 class="game-title">EmotionBlitz</h1>
+          <p class="game-description">React to Reddit memes as fast as you can!</p>
+          <button class="start-button" id="start-button">Start Game</button>
+        </div>
+        
+        <div class="game-screen" id="game-screen" style="display: none;">
+          <div class="content-card" id="content-card">
+            <div class="content-title" id="content-title"></div>
+            <div class="content-body" id="content-body"></div>
+            <div class="content-meta">
+              <span class="subreddit" id="subreddit"></span>
+              <span class="upvotes" id="upvotes"></span>
+            </div>
+          </div>
+          
+          <div class="reactions-container" id="reactions-container">
+            <!-- Reaction buttons will be dynamically added here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Game Footer -->
+      <div class="game-footer">
+        <div class="game-stats">
+          <span>Reactions: <span id="total-reactions">0</span></span>
+          <span>Correct: <span id="correct-reactions">0</span></span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="main.ts" defer></script>
+  </body>
+</html>
